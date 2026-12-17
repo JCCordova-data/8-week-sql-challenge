@@ -1,4 +1,4 @@
--- How many of each type of pizza was delivered?
+-- How many of each type of pizza was delivered? 
 
 SELECT
     pn.pizza_name,

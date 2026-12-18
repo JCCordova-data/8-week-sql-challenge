@@ -1,4 +1,4 @@
--- How many successful orders were delivered by each runner?
+-- How many successful orders were delivered by each runner? 
 
 SELECT ro.runner_id, COUNT(*) AS successful_orders
 FROM pizza_runner.runner_orders AS ro
